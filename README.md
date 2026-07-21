@@ -1,4 +1,5 @@
 Handwritten Tamil Character Recognition Using CNN
+
 This project implements an end-to-end deep learning system for recognizing handwritten Tamil characters using Convolutional Neural Networks (CNNs). Designed to tackle the challenges of the complex Tamil script and diverse handwriting styles, this solution aids in digitization, education, and preservation of the Tamil language.
 
 🚀 Features 🧠 Custom CNN architecture tailored for Tamil character recognition
